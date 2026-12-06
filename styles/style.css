@@ -81,7 +81,7 @@
 .header__theme-menu-button {
   display: block;
   border: 1px solid transparent;
-  padding: 1px 12px 3px;
+  padding: 3px 12px;
   color: var(--decor-color);
   line-height: 1;
   text-transform: lowercase;
@@ -183,7 +183,7 @@
 }
 
 .footer__title {
-  text-shadow: 2px 2px 0 var(--accent-color);
+  text-shadow: 2px 2px 0 var(--shadow-color);
 }
 
 @media (width >= 768px) {
